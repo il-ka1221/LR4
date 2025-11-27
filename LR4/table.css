@@ -1,0 +1,20 @@
+td{
+	margin: 5px;
+}
+
+th{
+	text-align: left;
+	background-color:white;
+}
+
+tr:nth-child(2n){
+	background-color:FF66FF;
+}
+tr:nth-child(2n+1){
+	background-color:6666FF;
+}
+
+table{
+	border-collapse: collapse;
+	width: 100%;
+}
